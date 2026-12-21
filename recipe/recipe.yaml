@@ -26,7 +26,6 @@ requirements:
   run:
     - python >=${{ python_min }}
     - executing >=2.1
-    - typing_extensions >=4.13
 
 tests:
   - python:
