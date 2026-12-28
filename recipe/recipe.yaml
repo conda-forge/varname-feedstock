@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: varname
-  version: "1.1.1"
+  version: "1.1.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/varname-${{ version }}.tar.gz
-  sha256: 04d9b1917f139f6e0c3dd2be4c22dc4d5870a877466ec3435d8f260897f0ca29
+  sha256: eed81ed3c74be25bfaf0dd244e6b80b99af9007727debe96bf0519c0b3901712
 
 build:
   number: 0
